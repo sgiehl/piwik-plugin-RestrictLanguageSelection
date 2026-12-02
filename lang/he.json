@@ -1,1 +1,6 @@
-{}
+{
+    "RestrictLanguageSelection": {
+        "RestrictLanguages": "יש לבחור את השפות שיהיו זמינות בתפריטי בחירת השפה.",
+        "UseRestriction": "שימוש בהגבלת שפות"
+    }
+}
