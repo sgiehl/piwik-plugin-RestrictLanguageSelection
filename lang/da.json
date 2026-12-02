@@ -1,1 +1,6 @@
-{}
+{
+    "RestrictLanguageSelection": {
+        "RestrictLanguages": "Vælg de sprog, der skal være tilgængelige i sprogvælgerne.",
+        "UseRestriction": "Brug sprogbegrænsning"
+    }
+}
