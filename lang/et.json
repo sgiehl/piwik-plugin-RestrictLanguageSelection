@@ -1,1 +1,6 @@
-{}
+{
+    "RestrictLanguageSelection": {
+        "RestrictLanguages": "Vali keeled, mis peaksid olema keelevalijates saadaval.",
+        "UseRestriction": "Kasuta keelepiirangut"
+    }
+}
