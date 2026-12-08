@@ -1,1 +1,6 @@
-{}
+{
+    "RestrictLanguageSelection": {
+        "RestrictLanguages": "Válassza ki a nyelvválasztókban elérhetővé tenni kívánt nyelveket.",
+        "UseRestriction": "Nyelvkorlátozás használata"
+    }
+}
