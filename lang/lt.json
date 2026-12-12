@@ -1,1 +1,6 @@
-{}
+{
+    "RestrictLanguageSelection": {
+        "RestrictLanguages": "Pasirinkite kalbas, kurias norite pateikti kalbos parinkikliuose.",
+        "UseRestriction": "Taikyti kalbų apribojimą"
+    }
+}
