@@ -1,1 +1,6 @@
-{}
+{
+    "RestrictLanguageSelection": {
+        "RestrictLanguages": "Jekk jogħġbok agħżel il-lingwi li trid ikollok disponibbli fis-selezzjonaturi tal-lingwa.",
+        "UseRestriction": "Uża restrizzjoni tal-lingwi"
+    }
+}
