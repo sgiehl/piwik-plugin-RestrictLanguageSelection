@@ -1,1 +1,6 @@
-{}
+{
+    "RestrictLanguageSelection": {
+        "RestrictLanguages": "Izberite jezike, ki naj bodo na voljo v izbirnikih jezika.",
+        "UseRestriction": "Uporabi omejitev jezikov"
+    }
+}

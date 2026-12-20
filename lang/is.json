@@ -1,1 +1,6 @@
-{}
+{
+    "RestrictLanguageSelection": {
+        "RestrictLanguages": "Veldu tungumálin sem þú vilt hafa tiltæk í tungumálavali.",
+        "UseRestriction": "Nota takmörkun tungumála"
+    }
+}
