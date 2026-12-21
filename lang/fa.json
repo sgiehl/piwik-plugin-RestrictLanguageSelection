@@ -1,1 +1,6 @@
-{}
+{
+    "RestrictLanguageSelection": {
+        "RestrictLanguages": "لطفاً زبان‌هایی را که می‌خواهید در انتخابگرهای زبان در دسترس باشند انتخاب کنید.",
+        "UseRestriction": "اعمال محدودیت زبان"
+    }
+}
